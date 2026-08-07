@@ -1,0 +1,46 @@
+body{
+    background: #d4a017;
+    width: 1200px;
+    margin: 0;
+    font-family: Arial;
+}
+
+header{
+    background: navy;
+    color:white;
+    text-align:center;
+    padding: 20px;
+}
+
+.cointainer{
+    width: 1200px;
+    display: flex;
+}
+
+.box{
+    width: 1000px;
+    margin: 20px;
+    background: #f4f4f4;
+    padding: 20px;
+    height: 400px;
+    border-radius: 8px;
+}
+
+.box img{
+    width: 800px;
+    height: 350px;
+}
+
+h1{
+    font-size: 20px;
+}
+
+p{
+    font-size: 12px;
+}
+
+h2, p{
+    text-align: center;
+    width: 1200px;
+}
+
